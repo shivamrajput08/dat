@@ -36,11 +36,12 @@ public class UserServiceImpl implements UserService {
     private final ModelMapper modelMapper;
     private final PasswordEncoder passwordEncoder;
     private final NotificationService notificationService;
+//    private final S3Service  s3Service;
 
 //    private final String uploadDir = "uploads/profile-pictures/"; //backend location for saving images
 
 //    private final String uploadDir = "/Users/mac/phegonDev/dat-react/public/profile-picture/"; //frontend location for saving images
-private final String uploadDir = "uploads/profile-pictures/";
+private final String uploadDir = "C:\\HealthCare\\dat-react\\public\\profile-picture";
 
     @Override
     public User getCurrentUser() {
@@ -187,8 +188,9 @@ private final String uploadDir = "uploads/profile-pictures/";
         }
     }
 
-    @Override
+
     public Response<?> uploadProfilePictureToS3(MultipartFile file) {
-        return null;
+    return  null;
     }
+
 }
